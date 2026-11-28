@@ -1,0 +1,9 @@
+﻿Input,Value
+Daily demand mean,20 units
+Daily demand standard deviation,6 units
+Lead-time mean,5 days
+Lead-time standard deviation,2 days
+Unit cost,$45
+Annual holding fraction,22%
+"Normal z, 95% / 98%",1.645 / 2.054
+Fixed order quantity Q,240 units

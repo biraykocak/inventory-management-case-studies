@@ -1,0 +1,3 @@
+﻿Region,Low demand (p=.5),High demand (p=.5),Shortage cost
+North,4,8,$10/unit
+South,3,9,$15/unit

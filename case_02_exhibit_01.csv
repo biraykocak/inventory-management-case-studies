@@ -1,0 +1,7 @@
+﻿Input,Value
+Annual demand,"12,000 units"
+Fixed ordering cost,$75/order
+Holding fraction,25%/year
+Tier 1: 100–900 units,$24.00/unit
+"Tier 2: 1,000–1,200 units",$23.80/unit
+Current lot,400 units
