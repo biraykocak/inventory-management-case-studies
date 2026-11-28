@@ -6,7 +6,7 @@ These are synthetic teaching data, not records of actual firms. All core exercis
 
 ## Getting started
 
-Download the complete ZIP and extract it before opening files. Open `Inventory_12_Baseline_Labs.xlsx` for the twelve original calculation labs; use `RC5_Additional_Labs.xlsx` for additional exercises in Cases 1, 3, 4, 10 and 12. The supplementary Case 12 exercise uses a stricter 99.8% critical service threshold than the baseline (97%). Enter percentages as percentages or decimal fractions. The larger 150-SKU model is not included in this reader package.
+Use GitHub’s Code → Download ZIP option and extract the complete archive before opening files. Open `Inventory_12_Baseline_Labs.xlsx` for the twelve original calculation labs; use `RC5_Additional_Labs.xlsx` for additional exercises in Cases 1, 3, 4, 10 and 12. The supplementary Case 12 exercise uses a stricter 99.8% critical service threshold than the baseline (97%). Enter percentages as percentages or decimal fractions. The larger 150-SKU model is not included in this reader package.
 
 - `data/`: 14 printed exhibit tables and a normalized Case 7 weekly table. Some CSV fields preserve printed display formatting; convert currencies and percentages before numeric analysis.
 - `python/`: 15 standalone examples. Run individually with Python 3, e.g. `python python/listing_01.py` (Windows: `py -3 python/listing_01.py`).
@@ -18,4 +18,6 @@ Run `python verify_companion.py` from the extracted folder. This checks file int
 
 Baseline miniature model: 1,024 combinations, 618 feasible, one optimum; calibration cost $133.34, average value $546.80, overall fill 99.60%, critical fill 98.78%; holdout critical fill 91.38% (below the 95% target). Differences between calibration and holdout are intentional.
 
-This is an author-review staging package, not yet publicly distributed. Distribution terms require author approval before release. No public download address is asserted.
+## Distribution terms
+
+See [LICENSE.md](LICENSE.md) for the educational-use permissions and restrictions. These terms become effective upon public release by the author. The paid book and its PDF, EPUB and Kindle editions are not included or licensed by this repository.
