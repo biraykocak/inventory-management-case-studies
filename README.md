@@ -2,6 +2,20 @@
 
 Companion to *Inventory Management: Decision-Making Through Case Studies: 12 Applied Business Cases in Inventory Planning and Optimization*, Biray Koçak.
 
+## About the book
+
+**Inventory Management: Decision-Making Through Case Studies**  
+*12 Applied Business Cases in Inventory Planning and Optimization*  
+**Author:** Biray Koçak (2026)
+
+This book presents twelve applied business cases that connect inventory management theory with quantitative analysis and managerial decision-making. Designed for university students, instructors, and professionals in logistics, supply chain management, and operations management, it explores practical inventory planning and optimization problems using business scenarios and analytical models.
+
+### Available editions on Amazon
+
+- [Paperback — Inventory Management: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HVMY1B5X)
+- [Hardcover — Inventory Management: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HVN2MVY4)
+- [Kindle eBook — Inventory Management: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HVLYW3LJ)
+
 These are synthetic teaching data, not records of actual firms. All core exercises can be completed from the book without a download. The package contains solutions and is not a secure exam package. No account, registration, paid subscription or proprietary optimizer is required to run the Python examples.
 
 ## Getting started
