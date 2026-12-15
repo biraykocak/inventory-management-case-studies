@@ -1,4 +1,4 @@
-# Inventory Management — optional companion materials
+# Inventory Management: Decision-Making Through Case Studies
 
 Companion to *Inventory Management: Decision-Making Through Case Studies: 12 Applied Business Cases in Inventory Planning and Optimization*, Biray Koçak.
 
@@ -9,6 +9,10 @@ Companion to *Inventory Management: Decision-Making Through Case Studies: 12 App
 **Author:** Biray Koçak (2026)
 
 This book presents twelve applied business cases that connect inventory management theory with quantitative analysis and managerial decision-making. Designed for university students, instructors, and professionals in logistics, supply chain management, and operations management, it explores practical inventory planning and optimization problems using business scenarios and analytical models.
+
+### Inventory management topics and learning resources
+
+Readers can practice inventory policy evaluation, inventory planning and optimization, cost and service-level trade-offs, and quantitative decision-making. The optional companion materials include Excel inventory management exercises, Python examples, synthetic case datasets, and a miniature inventory portfolio exercise for hands-on learning.
 
 ### Available editions on Amazon
 
